@@ -1,0 +1,8 @@
+SourceFile @0:0..35
+  Function "answer" @0:0..33
+    ReturnType "i32" @0:15..18
+    Block @0:19..33
+      TailExpression @0:25..31
+        Binary + @0:25..31
+          Integer "40" @0:25..27
+          Integer "2" @0:30..31

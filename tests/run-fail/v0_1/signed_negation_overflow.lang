@@ -1,0 +1,8 @@
+fn negate(value: i8) -> i8 {
+    -value
+}
+
+fn main() -> i32 {
+    let result: i8 = negate(-128);
+    0
+}

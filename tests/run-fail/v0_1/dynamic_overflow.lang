@@ -1,0 +1,8 @@
+fn checked_add(left: i8, right: i8) -> i8 {
+    left + right
+}
+
+fn main() -> i32 {
+    let result: i8 = checked_add(127, 1);
+    if result == 0 { 0 } else { 1 }
+}

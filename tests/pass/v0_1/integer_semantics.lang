@@ -1,0 +1,40 @@
+fn divide_i32(left: i32, right: i32) -> i32 {
+    left / right
+}
+
+fn remainder_i32(left: i32, right: i32) -> i32 {
+    left % right
+}
+
+fn arithmetic_i8(value: i8) -> i8 {
+    let mut result: i8 = value;
+    result -= 2;
+    result *= 3;
+    -result
+}
+
+fn arithmetic_u8(value: u8) -> u8 {
+    let mut result: u8 = value;
+    result += 2;
+    result *= 3;
+    result / 2
+}
+
+fn pointer_sized(left: isize, right: usize) -> bool {
+    left + 2 == 42 && right * 2 == 84
+}
+
+fn main() -> i32 {
+    if divide_i32(-7, 3) == -2
+        && divide_i32(7, -3) == -2
+        && remainder_i32(-7, 3) == -1
+        && remainder_i32(7, -3) == 1
+        && arithmetic_i8(5) == -9
+        && arithmetic_u8(12) == 21
+        && pointer_sized(40, 42)
+    {
+        0
+    } else {
+        1
+    }
+}

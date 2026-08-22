@@ -1,0 +1,20 @@
+fn combine(first: i32, second: i32) -> i32 {
+    first * 10 + second
+}
+
+fn main() -> i32 {
+    let mut state: i32 = 0;
+    let combined: i32 = combine({ state = 1; state }, { state = 2; state });
+
+    let mut compound: i32 = 5;
+    compound += { compound = 20; 1 };
+
+    false && { state = 10; true };
+    true || { state = 20; false };
+
+    if combined == 12 && state == 2 && compound == 6 {
+        0
+    } else {
+        1
+    }
+}

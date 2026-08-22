@@ -1,0 +1,24 @@
+fn divide(left: f64, right: f64) -> f64 {
+    left / right
+}
+
+fn add_single(left: f32, right: f32) -> f32 {
+    left + right
+}
+
+fn main() -> i32 {
+    let positive_infinity: f64 = divide(1.0, 0.0);
+    let negative_infinity: f64 = divide(-1.0, 0.0);
+    let not_a_number: f64 = divide(0.0, 0.0);
+    let rounded_single: f32 = add_single(16777216.0, 1.0);
+
+    if positive_infinity > 1e308
+        && negative_infinity < -1e308
+        && not_a_number != not_a_number
+        && rounded_single == 16777216.0
+    {
+        0
+    } else {
+        1
+    }
+}

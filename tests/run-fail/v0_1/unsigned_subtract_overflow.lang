@@ -1,0 +1,8 @@
+fn subtract(left: u8, right: u8) -> u8 {
+    left - right
+}
+
+fn main() -> i32 {
+    let result: u8 = subtract(0, 1);
+    0
+}

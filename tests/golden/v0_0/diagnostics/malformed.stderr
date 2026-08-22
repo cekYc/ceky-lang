@@ -1,0 +1,6 @@
+error[P0002]: expected parameter name
+ --> tests/fail/v0_0/malformed.lang:1:12
+   |
+ 1 | fn broken( {
+   |            ^ expected an identifier, found LEFT_BRACE
+   |

@@ -1,0 +1,13 @@
+fn calculate() -> f64 {
+    let left: f64 = 1.5;
+    let right: f64 = 2.25;
+    left + right
+}
+
+fn main() -> i32 {
+    if calculate() == 3.75 {
+        0
+    } else {
+        1
+    }
+}

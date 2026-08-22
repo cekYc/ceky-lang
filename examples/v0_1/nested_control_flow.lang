@@ -1,0 +1,23 @@
+fn classify_sum(limit: i32) -> i32 {
+    let mut index: i32 = 0;
+    let mut total: i32 = 0;
+
+    while index < limit {
+        if index % 2 == 0 {
+            total += index;
+        } else {
+            total -= index;
+        }
+        index += 1;
+    }
+
+    total
+}
+
+fn main() -> i32 {
+    if classify_sum(6) == -3 {
+        0
+    } else {
+        1
+    }
+}

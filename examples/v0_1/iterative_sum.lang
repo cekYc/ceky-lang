@@ -1,0 +1,19 @@
+fn sum_to(n: i32) -> i32 {
+    let mut total: i32 = 0;
+    let mut value: i32 = 1;
+
+    while value <= n {
+        total += value;
+        value += 1;
+    }
+
+    total
+}
+
+fn main() -> i32 {
+    if sum_to(100) == 5050 {
+        0
+    } else {
+        1
+    }
+}

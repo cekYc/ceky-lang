@@ -1,0 +1,8 @@
+fn broken( {
+    1;
+}
+
+fn recovered() -> i32 {
+    42
+}
+

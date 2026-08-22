@@ -1,0 +1,8 @@
+fn multiply(left: i8, right: i8) -> i8 {
+    left * right
+}
+
+fn main() -> i32 {
+    let result: i8 = multiply(64, 2);
+    0
+}

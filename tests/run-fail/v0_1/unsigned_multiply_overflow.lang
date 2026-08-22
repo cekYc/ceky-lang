@@ -1,0 +1,8 @@
+fn multiply(left: u64, right: u64) -> u64 {
+    left * right
+}
+
+fn main() -> i32 {
+    let result: u64 = multiply(18446744073709551615, 2);
+    0
+}

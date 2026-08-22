@@ -1,0 +1,8 @@
+fn divide(left: i8, right: i8) -> i8 {
+    left / right
+}
+
+fn main() -> i32 {
+    let result: i8 = divide(-128, -1);
+    0
+}

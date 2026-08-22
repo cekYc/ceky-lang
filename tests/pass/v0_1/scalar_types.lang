@@ -1,0 +1,26 @@
+fn scalars(
+    signed: i8,
+    unsigned: u64,
+    pointer_signed: isize,
+    pointer_unsigned: usize,
+    single: f32,
+    double: f64,
+    flag: bool
+) -> i32 {
+    if signed == -128
+        && unsigned == 18446744073709551615
+        && pointer_signed < 0
+        && pointer_unsigned > 0
+        && single == 1.25
+        && double == 2.5
+        && flag
+    {
+        0
+    } else {
+        1
+    }
+}
+
+fn main() -> i32 {
+    scalars(-128, 18446744073709551615, -1, 1, 1.25, 2.5, true)
+}
